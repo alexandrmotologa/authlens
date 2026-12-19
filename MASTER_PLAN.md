@@ -170,7 +170,7 @@ authlens/
 You are implementing **AuthLens**, a zero-config local OIDC/OAuth2 mock provider, PKCE flow inspector, and offline JWT security studio in Go 1.23 + React 19.
 
 ### Execution Plan:
-1. Initialize Go module `github.com/alexandrmotologa/authlens` in `B:\workgit\authlens`.
+1. Initialize Go module `github.com/alexandrmotologa/authlens` at the repository root.
 2. Implement `internal/oidc/` to serve standard OIDC discovery, JWKS, authorization code flow, and token endpoints on `:9099`.
 3. Implement `internal/pkce/verifier.go` to enforce RFC 7636 PKCE validation with SHA-256 code challenge computation.
 4. Implement `internal/jwt/` for 100% offline parsing and cryptographic verification of RSA, ECDSA, and HMAC tokens.
